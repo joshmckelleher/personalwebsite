@@ -3,110 +3,204 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Josh McKelleher.">
+  <meta name="description" content="Josh McKelleher, creative and founder of McKiller Productions, a short-form content studio.">
   <title>joshmckelleher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav container">
+    <nav class="nav">
       <a href="#top" class="logo">joshmckelleher</a>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#contact" class="nav-cta">Let's talk</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero container">
-      <p class="eyebrow">Hello, I'm</p>
-      <h1>Josh McKelleher</h1>
-      <p class="lead">I build things for the web and enjoy turning ideas into clean, useful products.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View my work</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    <!-- Hero -->
+    <section class="hero">
+      <img class="hero-bg" src="img/projector.jpg" alt="" fetchpriority="high">
+      <div class="hero-inner">
+        <p class="eyebrow">Creative &middot; Founder of McKiller Productions</p>
+        <h1>Josh<br>McKelleher</h1>
+        <p class="hero-lead">I make short-form content that stops the scroll.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">See the work</a>
+          <a href="#contact" class="btn btn-outline">Work with me</a>
+        </div>
       </div>
-      <div class="socials">
+      <div class="hero-socials socials">
         <a href="https://www.instagram.com/joshmckelleher/" target="_blank" rel="noopener" aria-label="Instagram">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
         </a>
         <a href="https://www.tiktok.com/@joshmckelleher" target="_blank" rel="noopener" aria-label="TikTok">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
         </a>
+        <a href="https://www.linkedin.com/in/joshuamckelleher/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg>
+        </a>
+      </div>
+      <a href="#intro" class="scroll-cue" aria-label="Scroll down">Scroll</a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Short-form</span><span>Reels</span><span>TikTok</span><span>Brand content</span><span>Direction</span><span>Editing</span>
+        <span>Short-form</span><span>Reels</span><span>TikTok</span><span>Brand content</span><span>Direction</span><span>Editing</span>
+      </div>
+    </div>
+
+    <!-- Intro -->
+    <section id="intro" class="intro section">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <p class="label">Hello</p>
+          <h2 class="statement">I'm a creative who turns ideas into content people actually watch.</h2>
+          <p class="muted">Write two or three sentences here about who you are and how you got into making content. What drives you, and what you want people to feel when they see your work.</p>
+        </div>
+        <figure class="intro-img reveal">
+          <img src="img/camera-dark.jpg" alt="Camera body and lenses on a dark surface" loading="lazy">
+        </figure>
       </div>
     </section>
 
-    <section id="about" class="section container">
-      <h2 class="section-title">About</h2>
-      <div class="about-grid">
-        <div>
-          <p>Write a short introduction here: who you are, what you do, and what you care about. Keep it to two or three short paragraphs.</p>
-          <p>Mention your background, the kind of work you enjoy, and what you are currently learning or looking for.</p>
+    <!-- Work -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label">Selected work</p>
+          <h2 class="section-title">The work</h2>
         </div>
-        <ul class="skills">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Git</li>
-          <li>Responsive Design</li>
-          <li>Accessibility</li>
+        <div class="work-grid">
+          <a href="#" class="work-item work-tall reveal">
+            <img src="img/clapper-desert.jpg" alt="Clapperboard held up against a desert sky" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>Brand campaign &middot; 2026</p></div>
+          </a>
+          <a href="#" class="work-item reveal">
+            <img src="img/edit-timeline.jpg" alt="Video editing timeline on a monitor" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>TikTok series &middot; 2026</p></div>
+          </a>
+          <a href="#" class="work-item reveal">
+            <img src="img/projector.jpg" alt="Film projector casting a beam of light" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>Music visual &middot; 2025</p></div>
+          </a>
+          <a href="#" class="work-item work-wide reveal">
+            <img src="img/mountain-shoot.jpg" alt="Photographer shooting on a mountain peak above the clouds" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>Travel reel &middot; 2025</p></div>
+          </a>
+          <a href="#" class="work-item reveal">
+            <img src="img/clapper-yellow.jpg" alt="Clapperboard and popcorn on a yellow background" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>Instagram Reels &middot; 2025</p></div>
+          </a>
+          <a href="#" class="work-item work-wide reveal">
+            <img src="img/microphone.jpg" alt="Studio microphone on a boom arm" loading="lazy">
+            <div class="work-meta"><h3>Project title</h3><p>Podcast clips &middot; 2024</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio -->
+    <section id="studio" class="studio">
+      <img class="studio-bg" src="img/cinema-dark.jpg" alt="" loading="lazy">
+      <div class="container studio-inner">
+        <div class="reveal">
+          <p class="label">The studio</p>
+          <h2 class="section-title">McKiller<br>Productions</h2>
+          <p class="studio-lead">A production company built for the feed. We plan, shoot and edit short-form content for brands and creators.</p>
+        </div>
+        <ul class="services reveal">
+          <li><span>01</span>Concept &amp; scripting</li>
+          <li><span>02</span>Shooting &amp; direction</li>
+          <li><span>03</span>Editing &amp; motion</li>
+          <li><span>04</span>Social strategy</li>
         </ul>
       </div>
     </section>
 
-    <section id="projects" class="section container">
-      <h2 class="section-title">Projects</h2>
-      <div class="project-grid">
-        <article class="card">
-          <h3>Project One</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li></ul>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Live</a>
-            <a href="#" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
-        <article class="card">
-          <h3>Project Two</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>JavaScript</li><li>API</li></ul>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Live</a>
-            <a href="#" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
-        <article class="card">
-          <h3>Project Three</h3>
-          <p>A short description of what this project does and the problem it solves.</p>
-          <ul class="tags"><li>Design</li><li>UX</li></ul>
-          <div class="card-links">
-            <a href="#" target="_blank" rel="noopener">Live</a>
-            <a href="#" target="_blank" rel="noopener">Code</a>
-          </div>
-        </article>
+    <!-- Story / Timeline -->
+    <section id="story" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label">The story</p>
+          <h2 class="section-title">How I got here</h2>
+        </div>
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-year">20XX</div>
+            <div class="tl-body">
+              <h3>The first camera</h3>
+              <p>Placeholder: when you first picked up a camera or started making videos, and what hooked you.</p>
+            </div>
+            <figure class="tl-img"><img src="img/camera-white.jpg" alt="Camera on a white table" loading="lazy"></figure>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-year">20XX</div>
+            <div class="tl-body">
+              <h3>Learning the craft</h3>
+              <p>Placeholder: study, a first job, or the projects where you learned to shoot and edit.</p>
+            </div>
+            <figure class="tl-img"><img src="img/edit-timeline.jpg" alt="Video editing timeline on a monitor" loading="lazy"></figure>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-year">20XX</div>
+            <div class="tl-body">
+              <h3>First big break</h3>
+              <p>Placeholder: a video that blew up, a first paying client, or a moment it got real.</p>
+            </div>
+            <figure class="tl-img"><img src="img/clapper-desert.jpg" alt="Clapperboard held up against a desert sky" loading="lazy"></figure>
+          </li>
+          <li class="tl-item reveal">
+            <div class="tl-year">20XX</div>
+            <div class="tl-body">
+              <h3>McKiller Productions is born</h3>
+              <p>Placeholder: why you started the company and what it set out to do.</p>
+            </div>
+            <figure class="tl-img"><img src="img/cinema-dark.jpg" alt="Empty cinema seats in red light" loading="lazy"></figure>
+          </li>
+          <li class="tl-item tl-now reveal">
+            <div class="tl-year">Now</div>
+            <div class="tl-body">
+              <h3>What's next</h3>
+              <p>Placeholder: what you're working on today and where you're heading.</p>
+            </div>
+            <figure class="tl-img"><img src="img/mountain-shoot.jpg" alt="Photographer shooting on a mountain peak above the clouds" loading="lazy"></figure>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="contact" class="section container">
-      <h2 class="section-title">Contact</h2>
-      <p class="contact-intro">Want to work together or just say hi? My inbox is open.</p>
-      <div class="contact-links">
-        <a href="mailto:jmckelleher0@gmail.com" class="btn btn-primary">Email me</a>
-        <a href="https://www.instagram.com/joshmckelleher/" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
-        <a href="https://www.tiktok.com/@joshmckelleher" target="_blank" rel="noopener" class="btn btn-ghost">TikTok</a>
-        <a href="https://www.linkedin.com/in/joshuamckelleher/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container reveal">
+        <p class="label">Contact</p>
+        <h2 class="contact-title">Let's make<br>something.</h2>
+        <p class="muted contact-intro">Got a brand, an idea or a collab in mind? Get in touch.</p>
+        <div class="contact-links">
+          <a href="mailto:jmckelleher0@gmail.com" class="btn btn-primary">Email me</a>
+          <a href="https://www.instagram.com/joshmckelleher/" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+          <a href="https://www.tiktok.com/@joshmckelleher" target="_blank" rel="noopener" class="btn btn-outline">TikTok</a>
+          <a href="https://www.linkedin.com/in/joshuamckelleher/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-inner">
       <p>&copy; <span id="year"></span> joshmckelleher</p>
+      <p>McKiller Productions</p>
     </div>
   </footer>
 

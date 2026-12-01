@@ -1,17 +1,18 @@
 # Personal Website
 
-A simple, responsive single-page portfolio built with plain HTML, CSS, and a little JavaScript. No build tools needed.
+Single-page portfolio for Josh McKelleher and McKiller Productions, built with plain HTML, CSS, and a little JavaScript. No build tools needed. Hosted on GitHub Pages from `main`.
 
 ## Run locally
 
-Open `index.html` in any browser. That's it. Works the same on Mac and Windows.
+Open `index.html` in any browser.
 
 ## Structure
 
 ```
-index.html      Page content (About, Projects, Contact)
-css/style.css   Styles, including dark mode and mobile layout
-js/main.js      Mobile menu toggle and footer year
+index.html      Page content: hero, intro, work grid, studio, timeline, contact
+css/style.css   Styles, including the mobile layout
+js/main.js      Mobile menu, header on scroll, scroll-in animations, footer year
+img/            Photos (currently Unsplash placeholders; swap in your own with the same file names)
 ```
 
 ## Line endings
