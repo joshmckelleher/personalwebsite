@@ -7,8 +7,8 @@
   --accent: #ff8a3d;
   --accent-hover: #ffb15c;
   --grad: linear-gradient(90deg, #ff5f6d 0%, #ff8a3d 50%, #ffcf6b 100%);
-  --display: "League Gothic", "Arial Narrow", Impact, sans-serif;
-  --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --max-width: 1240px;
   --gutter: clamp(16px, 4vw, 48px);
 }
@@ -550,3 +550,15 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 900px) {
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Font B: Bricolage Grotesque (bold, playful) */
+.section-title, .logo, .hero h1, .marquee-track span, .work-meta h3,
+.tl-year, .contact-title, .def-word, .stat-num {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-transform: none;
+}
+.hero h1 { font-size: clamp(3.25rem, 12vw, 10rem); line-height: 0.9; overflow-wrap: anywhere; }
+.section-title { font-size: clamp(2.75rem, 7vw, 6rem); }
+.contact-title { font-size: clamp(3rem, 10vw, 8.5rem); }
+.stat-num, .tl-year { font-size: clamp(3rem, 6vw, 5rem); }
