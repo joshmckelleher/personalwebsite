@@ -589,3 +589,4 @@ a { color: inherit; text-decoration: none; }
   .about-portrait { max-width: 420px; }
 }
 .talent-pics img.pos-top { object-position: center 8%; }
+.talent-pics img.pos-up { object-position: center 85%; }
