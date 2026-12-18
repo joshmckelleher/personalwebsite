@@ -588,3 +588,4 @@ a { color: inherit; text-decoration: none; }
   .about-hero-grid, .talent-row { grid-template-columns: 1fr; }
   .about-portrait { max-width: 420px; }
 }
+.talent-pics img.pos-top { object-position: center 8%; }
