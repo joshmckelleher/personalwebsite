@@ -621,3 +621,4 @@ a { color: inherit; text-decoration: none; }
   .addon { flex-direction: column; align-items: flex-start; }
 }
 .addon .pkg-tag { color: #000; }
+.pkg-extra { margin: 24px 0 0; color: var(--muted); } .pkg-extra strong { color: var(--text); }
