@@ -41,3 +41,25 @@ if ('IntersectionObserver' in window) {
 
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Underline the nav tab for the page or section you're on
+const pageLink = links.querySelector('[aria-current="page"]');
+const here = location.pathname.split('/').pop() || 'index.html';
+const spy = [...links.querySelectorAll('a')].map((a) => {
+  const [path, id] = a.getAttribute('href').split('#');
+  if (!id || (path && path !== here)) return null;
+  const el = document.getElementById(id);
+  return el ? { a, el } : null;
+}).filter(Boolean);
+const setActive = () => {
+  let cur = null;
+  spy.forEach((s) => { if (s.el.getBoundingClientRect().top <= window.innerHeight * 0.4) cur = s; });
+  if (spy.length && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+    cur = spy.reduce((a, b) => (b.el.offsetTop > a.el.offsetTop ? b : a));
+  }
+  links.querySelectorAll('a').forEach((a) => a.removeAttribute('aria-current'));
+  if (cur) cur.a.setAttribute('aria-current', 'location');
+  else if (pageLink) pageLink.setAttribute('aria-current', 'page');
+};
+setActive();
+window.addEventListener('scroll', setActive, { passive: true });
